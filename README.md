@@ -1,1 +1,5 @@
-Working on recursive algorithm with fibonacci and merge sort
+# Merge sort and fibonacci algorithms
+
+Working on recursive algorithm.
+- Build a fibonacci algotithm
+- Merge sort algorithm based on divide and conquer concept.
